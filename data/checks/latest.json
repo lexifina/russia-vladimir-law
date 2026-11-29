@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:27:02Z",
+ "generated": "2026-11-29T06:20:45Z",
  "latest": {
   "pravo-vladimir|russia/vladimir/acts": {
    "attempt": 1,
@@ -13,34 +13,25 @@
    },
    "census": {
     "checked": 2011,
-    "current": 2007,
+    "current": 2011,
     "gone": 0,
-    "held": 2007,
-    "newest_in_repo": "2026-11-09",
-    "pending": 4,
-    "repo": 2007,
+    "held": 2011,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 2011,
     "source_in_scope": 2011
    },
-   "check_id": "ru-pravo-vladimir-20261128T061339Z",
-   "commits": {
-    "count": 2,
-    "from": "40f75f7c89018d37f009e698e28d3a1e5c7eeacb",
-    "to": "3fc45e06bd9fa2993c736a4f9f7569c5a8126035"
-   },
+   "check_id": "ru-pravo-vladimir-20261129T060754Z",
+   "commits": null,
    "corpus": "russia/vladimir/acts",
    "error": null,
-   "finished": "2026-11-28T06:15:34Z",
+   "finished": "2026-11-29T06:09:03Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region33: 2011 law-type documents listed (every page read); 2007 held here; 4 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region33: 2011 law-type documents listed (every page read); 2011 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3300202611270008",
-     "3300202611270009",
-     "3300202611270010",
-     "3300202611270011"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -48,31 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3300202611270008",
-     "3300202611270009",
-     "3300202611270010",
-     "3300202611270011"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2011 law-type documents in block region33; newest published 2026-11-27",
    "source": "pravo-vladimir",
-   "started": "2026-11-28T06:13:39Z",
+   "started": "2026-11-29T06:07:54Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
