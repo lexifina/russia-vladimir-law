@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Vladimir Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 06:07 UTC, Vladimir Oblast: Official Internet Portal of Legal Information (region33): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 06:26 UTC, Vladimir Oblast: Official Internet Portal of Legal Information (region33): 14 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Vladimir Oblast: Official Internet Portal of Legal Information (region33)](http://publication.pravo.gov.ru/documents/block/region33) | `zakony-<year>/` | daily | 2026-12-04 06:07 UTC | no change | watched |
+| [Vladimir Oblast: Official Internet Portal of Legal Information (region33)](http://publication.pravo.gov.ru/documents/block/region33) | `zakony-<year>/` | daily | 2026-12-05 06:26 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:25](checks/2026-12.md#ru-pravo-vladimir-20261205t062538z) | pravo-vladimir | 14 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vladimir-law/compare/fa0a41e96df0...c757ff466124) |
 | [2026-12-04 06:07](checks/2026-12.md#ru-pravo-vladimir-20261204t060700z) | pravo-vladimir | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 06:04](checks/2026-12.md#ru-pravo-vladimir-20261203t060433z) | pravo-vladimir | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 06:07](checks/2026-12.md#ru-pravo-vladimir-20261202t060722z) | pravo-vladimir | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
