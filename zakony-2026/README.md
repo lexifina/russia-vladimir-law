@@ -1,6 +1,6 @@
 # Vladimir Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 29 versions, from 2026-02-04 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region33>
+Законы 2026 · 30 versions, from 2026-02-04 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region33>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -83,6 +83,7 @@
 | Закон № 168-ОЗ | [168-oz.md](168-oz.md) | 1 | 2026-11-27 |
 | Закон № 169-ОЗ | [169-oz.md](169-oz.md) | 1 | 2026-12-04 |
 | Закон № 17-ОЗ | [17-oz.md](17-oz.md) | 1 | 2026-03-11 |
+| Закон № 170-ОЗ | [170-oz.md](170-oz.md) | 1 | 2026-12-07 |
 | Закон № 18-ОЗ | [18-oz.md](18-oz.md) | 1 | 2026-03-11 |
 | Закон № 19-ОЗ | [19-oz.md](19-oz.md) | 1 | 2026-03-11 |
 | Закон № 2-ОЗ | [2-oz.md](2-oz.md) | 1 | 2026-02-07 |
