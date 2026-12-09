@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:24:48Z",
+ "generated": "2026-12-09T16:13:31Z",
  "latest": {
   "pravo-vladimir|russia/vladimir/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 2013,
-    "current": 2012,
+    "current": 2013,
     "gone": 0,
-    "held": 2012,
-    "newest_in_repo": "2026-12-04",
-    "pending": 1,
-    "repo": 2012,
+    "held": 2013,
+    "newest_in_repo": "2026-12-07",
+    "pending": 0,
+    "repo": 2013,
     "source_in_scope": 2013
    },
-   "check_id": "ru-pravo-vladimir-20261208T060934Z",
-   "commits": {
-    "count": 2,
-    "from": "1a4865eae6878603111b051df298fe669d91d2fd",
-    "to": "7f581eec84243cb64bb90c3be01afd197075fcd5"
-   },
+   "check_id": "ru-pravo-vladimir-20261209T160133Z",
+   "commits": null,
    "corpus": "russia/vladimir/acts",
    "error": null,
-   "finished": "2026-12-08T06:10:41Z",
+   "finished": "2026-12-09T16:02:42Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region33: 2013 law-type documents listed (every page read); 2012 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region33: 2013 law-type documents listed (every page read); 2013 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3300202612070004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3300202612070004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2013 law-type documents in block region33; newest published 2026-12-07",
    "source": "pravo-vladimir",
-   "started": "2026-12-08T06:09:34Z",
+   "started": "2026-12-09T16:01:33Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261208-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
