@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:13:31Z",
+ "generated": "2026-12-10T01:09:24Z",
  "latest": {
   "pravo-vladimir|russia/vladimir/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2013,
     "source_in_scope": 2013
    },
-   "check_id": "ru-pravo-vladimir-20261209T160133Z",
+   "check_id": "ru-pravo-vladimir-20261210T005609Z",
    "commits": null,
    "corpus": "russia/vladimir/acts",
    "error": null,
-   "finished": "2026-12-09T16:02:42Z",
+   "finished": "2026-12-10T00:57:37Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region33: 2013 law-type documents listed (every page read); 2013 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2013 law-type documents in block region33; newest published 2026-12-07",
    "source": "pravo-vladimir",
-   "started": "2026-12-09T16:01:33Z",
+   "started": "2026-12-10T00:56:09Z",
    "unexplained": 0,
    "update": {
     "parts": []
