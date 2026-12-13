@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:11:10Z",
+ "generated": "2026-12-13T15:11:49Z",
  "latest": {
   "pravo-vladimir|russia/vladimir/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-vladimir-20261212T150547Z",
+   "check_id": "ru-pravo-vladimir-20261213T150615Z",
    "commits": null,
    "corpus": "russia/vladimir/acts",
    "error": "RuntimeError: russia-vladimir-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:05:48Z",
+   "finished": "2026-12-13T15:06:18Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-vladimir",
-   "started": "2026-12-12T15:05:47Z",
+   "started": "2026-12-13T15:06:15Z",
    "unexplained": 0,
    "verify": null
   }
