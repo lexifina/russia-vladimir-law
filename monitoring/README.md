@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Vladimir Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:50 UTC, Vladimir Oblast: Official Internet Portal of Legal Information (region33): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:06 UTC, Vladimir Oblast: Official Internet Portal of Legal Information (region33): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:06](checks/2026-12.md#ru-pravo-vladimir-20261221t150620z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:06](checks/2026-12.md#ru-pravo-vladimir-20261221t140624z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:06](checks/2026-12.md#ru-pravo-vladimir-20261221t130620z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:06](checks/2026-12.md#ru-pravo-vladimir-20261221t120622z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:06](checks/2026-12.md#ru-pravo-vladimir-20261221t110619z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:06](checks/2026-12.md#ru-pravo-vladimir-20261221t100617z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:06](checks/2026-12.md#ru-pravo-vladimir-20261221t090627z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:06](checks/2026-12.md#ru-pravo-vladimir-20261221t080624z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:12](checks/2026-12.md#ru-pravo-vladimir-20261221t051229z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:50](checks/2026-12.md#ru-pravo-vladimir-20261220t165040z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:17](checks/2026-12.md#ru-pravo-vladimir-20261220t121758z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:05](checks/2026-12.md#ru-pravo-vladimir-20261220t090540z) | pravo-vladimir | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
