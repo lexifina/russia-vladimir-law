@@ -4236,12 +4236,48 @@
     },
     {
      "from": "2026-12-07",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-09",
+     "status": "replaced",
      "text_as_of": null,
      "units": 170,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region33",
      "sha256": "d5a1fe8aa022e7e5108ffb6d22764d2844fe46be71b0bfb326f11637f0091521"
+    },
+    {
+     "from": "2026-12-10",
+     "to": "2026-12-23",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 174,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region33",
+     "sha256": "697524795b1e903dd000ad9a3ddbe6d0744d6e41caa8f4721341c719f028593a"
+    },
+    {
+     "from": "2026-12-24",
+     "to": "2026-12-24",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 175,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region33",
+     "sha256": "ef9b489c2e1d9166a73600cc817081b4f0bb5689af8db10bc521c64a25c54452"
+    },
+    {
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 188,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region33",
+     "sha256": "9c12bafa53a2af13cd80123f4590b3998e418c8e78272b1f54c9f6e49a238b07"
+    },
+    {
+     "from": "2026-12-28",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 189,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region33",
+     "sha256": "05dacea05f7faa5f2609bdceae767322f4d612ff351554b1cef8177ae9af58c5"
     }
    ]
   }
